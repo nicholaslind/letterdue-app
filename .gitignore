@@ -1,0 +1,26 @@
+node_modules
+dist
+.output
+.vercel
+.tanstack
+.env
+.env.*
+!.env.example
+*.local
+.node_modules.lock
+.project_id
+
+
+# Keys — never put these on GitHub
+.grok/
+.project_id
+.env
+.env.*
+!.env.example
+
+screenshots
+attachments
+artifacts
+.data
+*.log
+.DS_Store
